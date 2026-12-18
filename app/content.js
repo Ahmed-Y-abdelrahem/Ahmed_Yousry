@@ -69,6 +69,7 @@ export const expertise = [
 ]
 
 export const projects = [
+  { title: 'SAIL Creative Solutions', category: 'Creative agency website', image: 'sail', url: 'https://www.sail-ksa.com/', summary: 'A bilingual website showcasing the Saudi creative agency’s branding, digital marketing, media production, and event work.' },
   { title: 'High Dam General Contracting', category: 'Contracting website', image: 'high-dam', url: 'https://high-dam.vercel.app/en', summary: 'A bilingual company website showcasing contracting services, industries, and projects in Saudi Arabia.' },
   { title: 'ECO LMTD', category: 'Contracting website', image: 'eco', url: 'https://ecolmtd.com/', summary: 'A company website that gives prospective clients a place to explore contracting services.' },
   { title: 'APTC', category: 'Contracting website', image: 'aptc', url: 'https://aptc-tan.vercel.app/', repository: 'https://github.com/Ahmed-Y-abdelrahem/APTC', summary: 'A web presence for a contracting company to showcase its capabilities to prospective clients.' },
